@@ -88,7 +88,7 @@ const tigrinyaBookNames: Record<string, string> = {
   Nehemiah: "ነህምያ",
   Esther: "ኣስቴር",
   Job: "እዮብ",
-  Psalms: "ዝሙር ዳዊት",
+  Psalms: "መዝሙር ዳዊት",
   Proverbs: "ምሳሌ",
   Ecclesiastes: "መክብብ",
   "Song of Solomon": "መኃልየ መኃልይ",
